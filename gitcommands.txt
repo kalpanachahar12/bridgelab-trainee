@@ -1,0 +1,23 @@
+git commands-
+git --version - check installed git version
+git config --global user.name "name" - set username
+git config --global user.email "email" - set email
+git config --list - view git configuration
+git clone URL - copy remote repository to local system
+git status - check file status
+git add file.txt - add single file to staging
+git add . - add all files to staging include hidden files
+git add * - add all files accept hidden files
+git add * .js - add all files of extension .js
+git restore file.txt - discard changes in file
+git rm file.txt - delete file from repository
+git commit -m "msg" - save changes with message
+git log - view commit history
+git branch - show branches
+git branch name - create branch
+git checkout name - switch branch
+git checkout -b name - create and switch branch
+git branch -d name - delete branch
+git push origin branch - upload code
+git push -u origin main - first push
+git pull origin main - download the latest changes from a remote repository
